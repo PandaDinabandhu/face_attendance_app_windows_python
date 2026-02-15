@@ -16,3 +16,6 @@ mysql-connector-python==8.3.0
 pandas==2.2.0
 openpyxl==3.1.2
 
+# Config
+python-dotenv==1.0.0
+
